@@ -1,0 +1,2 @@
+{"id":"g1","group":"booking-weekend","kind":"in_domain","prompt":"Cuối tuần còn chỗ làm móng không?","expected":"DAT_LICH"}
+{"id":"g2","group":"sports","kind":"ood","prompt":"Đội nào thắng trận bóng đá?","expected":"NGOAI_PHAM_VI"}

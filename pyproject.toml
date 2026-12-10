@@ -62,10 +62,11 @@ Repository = "https://github.com/modelscope/easydistill"
 
 [project.scripts]
 easydistill = "easydistill.cli:main"
+chungcat = "chungcat.sop:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["easydistill*"]
+include = ["easydistill*", "chungcat*"]
 
 [tool.black]
 line-length = 100

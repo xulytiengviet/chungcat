@@ -1,3 +1,23 @@
+# CHUNGCAT - Khung chuẩn chưng cất tri thức AI
+
+**SOP v0.1** | Long Ngo | Giữ nguyên EasyDistill 2.0 và Apache-2.0.
+
+Chưng cất hộp đen trong ngách hẹp, huấn luyện LoRA/QLoRA và thay thế API có kiểm định. Chỉ sử dụng dữ liệu và teacher được phép huấn luyện. Không tuyên bố mô hình đã được huấn luyện.
+
+- [SOP đầy đủ](docs/CHUNGCAT-SOP.md)
+- [Cấu hình teacher](configs/chungcat/teacher.yaml) / [LoRA](configs/chungcat/lora.yaml)
+- [Dữ liệu smoke test tiếng Việt](examples/chungcat/)
+
+```bash
+pip install -e .
+chungcat prepare --source examples/chungcat/reviewed.jsonl --gold examples/chungcat/gold.jsonl --out outputs/chungcat_data
+chungcat --help
+```
+
+CLI bổ sung: prepare, predict (loopback only), evaluate (quality gate). Các bước GPU/export/serve dùng công cụ bên ngoài; chưa xác minh production.
+
+---
+
 # EasyDistill 2
 
 EasyDistill 2 is a config-driven knowledge distillation toolkit for turning black-box teacher models into high-quality training data. It composes atomic operators—generation, evaluation, filtering, rewriting, balancing, and preference scoring—into end-to-end pipelines that produce SFT datasets, DPO preference pairs, and multi-modal training data.
